@@ -1,0 +1,39 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "0.1",
+	"FriendlyName": "Realistic Sensors ROS",
+	"Description": "Publishes RealisticSensors output as standard ROS 2 messages (sensor_msgs Image / CameraInfo, std_msgs String, /clock) through TempoROS, as the 'ros' output sink. RealisticSensors itself stays ROS-free.",
+	"Category": "Other",
+	"CreatedBy": "Scott Greenwood",
+	"CreatedByURL": "",
+	"DocsURL": "",
+	"MarketplaceURL": "",
+	"SupportURL": "",
+	"CanContainContent": false,
+	"IsBetaVersion": true,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "RealisticSensorsROS",
+			"Type": "Runtime",
+			"LoadingPhase": "Default",
+			"PlatformAllowList": [
+				"Win64",
+				"Linux",
+				"Mac"
+			]
+		}
+	],
+	"Plugins": [
+		{
+			"Name": "RealisticSensors",
+			"Enabled": true
+		},
+		{
+			"Name": "TempoROS",
+			"Enabled": true
+		}
+	]
+}

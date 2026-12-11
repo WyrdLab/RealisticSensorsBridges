@@ -1,0 +1,48 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "0.1",
+	"FriendlyName": "Realistic Sensors Tempo",
+	"Description": "Makes RealisticSensors follow Tempo: the thermal time of day, the thermal clock and the thermal sun come from Tempo's geographic date, time and place (RS ADR-0037). RealisticSensors itself stays Tempo-free.",
+	"Category": "Other",
+	"CreatedBy": "Scott Greenwood",
+	"CreatedByURL": "",
+	"DocsURL": "",
+	"MarketplaceURL": "",
+	"SupportURL": "",
+	"CanContainContent": false,
+	"EnabledByDefault": false,
+	"IsBetaVersion": true,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "RealisticSensorsTempo",
+			"Type": "Runtime",
+			"LoadingPhase": "Default",
+			"PlatformAllowList": [
+				"Win64",
+				"Linux",
+				"Mac"
+			]
+		}
+	],
+	"Plugins": [
+		{
+			"Name": "RealisticSensors",
+			"Enabled": true
+		},
+		{
+			"Name": "TempoGeographic",
+			"Enabled": true
+		},
+		{
+			"Name": "GeoReferencing",
+			"Enabled": true
+		},
+		{
+			"Name": "SunPosition",
+			"Enabled": true
+		}
+	]
+}
