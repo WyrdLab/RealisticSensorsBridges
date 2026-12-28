@@ -9,7 +9,7 @@ each bridge depends on RS, never the other way round, and the two do not depend 
 
 | Plugin | What | Builds on |
 |---|---|---|
-| `RealisticSensorsROS` | RS output as ROS 2 messages: the `ros` output sink, over TempoROS | a stock UE 5.8 |
+| `RealisticSensorsROS` | RS output as ROS 2 messages: the `ros` output sink, over TempoROS | a stock UE 5.9 |
 | `RealisticSensorsTempo` | RS follows Tempo's geographic date, time and place (RS ADR-0037) | only an engine with Tempo's patched UnrealBuildTool |
 
 ## Build and test
@@ -23,8 +23,8 @@ The testbed keeps `RealisticSensorsTempo` disabled, because Tempo's modules do n
   (`RealisticSensorsROS/Source/RealisticSensorsROS/Private/Tests/`). The testbed's C++ suite,
   `Automation RunTests RealisticSensors+Tempo.ROS+SceneManifest`, runs them with RS's tests, and TempoROS's own
   `Tempo.ROS` group beside them.
-- `RealisticSensorsROS.Transport.RosIsInitialized` fails, by design, when TempoROS cannot start ROS (its two
-  OpenSSL DLLs missing: the testbed `README.md`, "Clone").
+- `RealisticSensorsROS.Transport.RosIsInitialized` fails, by design, when TempoROS cannot start ROS (its
+  third-party libraries missing: the testbed `README.md`, "Clone").
 - `RealisticSensorsTempo`'s tests are the `RealisticSensorsTempo.Tempo.*` group. They run only in a project where
   Tempo builds, so the testbed's suite does not run them.
 - The public headers (`*/Source/*/Public`) are in the testbed's C++ docs check (`tools/lanes/check_cpp_docs.py`).

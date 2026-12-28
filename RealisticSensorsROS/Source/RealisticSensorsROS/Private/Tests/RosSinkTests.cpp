@@ -1215,9 +1215,8 @@ bool FRSROSTransportRosIsInitializedTest::RunTest(const FString& Parameters)
     // depends on TempoROS, so the context is up before any test can run. rclcpp's init failure is
     // logged once at startup, outside every test, so the suite cannot see it any other way. Creates no
     // node (node teardown hangs UE on this host, see PURPOSE).
-    const TCHAR* const Fix = TEXT("The startup log has 'Failed to initialize rclcpp': the usual cause is the two OpenSSL "
-                                  "1.1 DLLs missing beside the rclcpp binaries; run tools/temporos/post_setup_windows.sh "
-                                  "from the testbed root (README)");
+    const TCHAR* const Fix = TEXT("The startup log has 'Failed to initialize rclcpp': the usual cause is a missing or "
+                                  "incomplete rclcpp download; run TempoROS's Scripts/SyncDeps.sh (the testbed README)");
     return TestTrue(FString::Printf(TEXT("rclcpp is initialized (FTempoROSModule::IsROSInitialized). %s"), Fix),
         FTempoROSModule::IsROSInitialized());
 }

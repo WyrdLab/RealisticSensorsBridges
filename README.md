@@ -18,8 +18,8 @@ not a `sensor_config` record reached the sink. An orthographic camera publishes 
 cannot describe it; its scale is in its `sensor_config`), and neither does an image that carries no camera (the
 cube's). The topic table is in `RealisticSensorsROS/Source/RealisticSensorsROS/Private/RosSensorSink.h`.
 
-ROS discovery reaches the whole local network by default. TempoROS's `ROS Discovery Range` setting (on TempoROS
-branch `rs/5.8`, which the testbed pins at commit `d7f8c04`) defaults to `Subnet`, network-wide; set it to
+ROS discovery reaches the whole local network by default. TempoROS's `ROS Discovery Range` setting (in the
+TempoROS fork the testbed pins) defaults to `Subnet`, network-wide; set it to
 `Localhost` to keep ROS traffic on this machine. `Localhost` also cuts off a subscriber in WSL2 (NAT networking, the default) or
 in a container, silently.
 
